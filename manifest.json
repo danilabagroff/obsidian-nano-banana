@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-nano-banana",
+  "name": "Nano-Banana",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Edit images via text prompts using the Google Gemini API (Nano Banana).",
+  "author": "Cadabra Company",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

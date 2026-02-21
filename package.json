@@ -1,0 +1,23 @@
+{
+  "name": "nano-obsidian",
+  "version": "1.0.0",
+  "description": "Obsidian plugin for AI image editing via Gemini (Nano Banana)",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": ["obsidian", "gemini", "ai", "image"],
+  "author": "NanoObsidian",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "esbuild": "^0.25.0",
+    "tslib": "^2.4.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "obsidian": "latest"
+  }
+}

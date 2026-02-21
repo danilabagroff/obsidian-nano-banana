@@ -1,0 +1,73 @@
+/* NanoObsidian Plugin Styles */
+
+/* Settings page subtitle */
+.nano-obsidian-subtitle {
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  font-size: 0.9em;
+}
+
+/* Modal prompt textarea */
+.nano-obsidian-prompt-input {
+  width: 100%;
+  min-height: 90px;
+  resize: vertical;
+  font-family: var(--font-text);
+  font-size: var(--font-ui-medium);
+  padding: 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  display: block;
+  transition: border-color 0.15s ease;
+}
+
+.nano-obsidian-prompt-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px rgba(var(--interactive-accent-rgb, 120, 100, 220), 0.15);
+}
+
+.nano-obsidian-prompt-input.nano-obsidian-error {
+  border-color: var(--color-red);
+}
+
+/* Hint text below modal buttons */
+.nano-obsidian-hint {
+  color: var(--text-muted);
+  font-size: 0.78em;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+/* Loading notice container */
+.nano-obsidian-loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 0;
+}
+
+.nano-obsidian-loading span {
+  font-size: 0.9em;
+}
+
+/* CSS spinner animation */
+.nano-obsidian-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--background-modifier-border);
+  border-top-color: var(--interactive-accent);
+  border-radius: 50%;
+  animation: nano-obsidian-spin 0.75s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes nano-obsidian-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
